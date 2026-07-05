@@ -32,5 +32,11 @@ namespace ClincManagementApi.Controllers
             return Ok("Appointment Created!!");
         }
 
+
+
+
+
+
+
     }
 }
